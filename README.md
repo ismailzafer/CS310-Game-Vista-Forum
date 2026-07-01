@@ -1,4 +1,4 @@
-# CS310 - Game Forum
+# CS310 - Game Vista Forum
 
 The term project for the CS310 - Mobile Application Development course taken at 2023-2024 fall term. This repository contains the source code for the project, which has been coded with Java, using Spring Tool Suite and MongoDB.
 
